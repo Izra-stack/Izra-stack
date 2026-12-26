@@ -5,6 +5,7 @@
 
 I’m passionate about building software, exploring new technologies, and continuously improving my skills. I enjoy turning ideas into real-world applications that solve problems and make a positive impact. I’m always eager to learn, take on new challenges, and create meaningful solutions through technology.
 
+
 ---
 ## Focus Areas
 
