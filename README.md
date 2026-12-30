@@ -8,6 +8,7 @@ I’m passionate about building software, exploring new technologies, and contin
 ---
 ## Focus Areas
 
+
 - Web Application Development
 - Mobile Application Development
 - UI/UX Designer
